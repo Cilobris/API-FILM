@@ -1,0 +1,239 @@
+/* mon premier site web ! */
+
+body {
+  background-color: #1a1a2e;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* la navbar en haut */
+.navbar {
+  background-color: #16213e;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #e94560;
+}
+
+.navbar h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #e94560;
+}
+
+/* les boutons de catégorie */
+.categories {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  background-color: #16213e;
+}
+
+.btn-cat {
+  padding: 10px 20px;
+  border: 2px solid #e94560;
+  border-radius: 5px;
+  background: transparent;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-cat:hover {
+  background-color: #e94560;
+}
+
+.btn-cat.active {
+  background-color: #e94560;
+}
+
+/* le formulaire de recherche par genre */
+.form-genres {
+  background-color: #16213e;
+  border: 2px solid #0f3460;
+  border-radius: 8px;
+  padding: 20px 30px;
+  margin: 20px 40px;
+}
+
+.form-genres h3 {
+  margin: 0 0 15px 0;
+  color: #e94560;
+  font-size: 16px;
+}
+
+.checkboxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.checkboxes label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #0f3460;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.checkboxes label:hover {
+  border-color: #e94560;
+}
+
+.checkboxes input[type="checkbox"] {
+  accent-color: #e94560;
+  cursor: pointer;
+}
+
+.btn-recherche {
+  padding: 9px 22px;
+  background-color: #e94560;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.btn-recherche:hover {
+  background-color: #c73652;
+}
+
+.btn-reset {
+  padding: 9px 22px;
+  background: transparent;
+  border: 2px solid #e94560;
+  border-radius: 5px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-reset:hover {
+  background-color: #e94560;
+}
+
+/* la grille de films */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  padding: 20px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* chaque carte de film */
+.card {
+  background-color: #16213e;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid #0f3460;
+}
+
+.card:hover {
+  border-color: #e94560;
+}
+
+.card img {
+  width: 100%;
+  display: block;
+}
+
+.card-info {
+  padding: 10px;
+}
+
+.card-info h3 {
+  font-size: 14px;
+  margin: 0 0 5px 0;
+}
+
+.card-info p {
+  font-size: 12px;
+  color: #aaa;
+  margin: 0;
+}
+
+.card-note {
+  color: gold !important;
+}
+
+/* la popup de détails */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  z-index: 999;
+}
+
+.modal-content {
+  background: #16213e;
+  border: 2px solid #e94560;
+  border-radius: 10px;
+  padding: 30px;
+  max-width: 700px;
+  margin: 80px auto;
+  display: flex;
+  gap: 20px;
+  position: relative;
+}
+
+.modal-content img {
+  width: 180px;
+  border-radius: 5px;
+  flex-shrink: 0;
+}
+
+.modal-text h2 {
+  margin-top: 0;
+  color: #e94560;
+}
+
+.modal-text p {
+  color: #ccc;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  cursor: pointer;
+  color: #e94560;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.close-btn:hover {
+  text-decoration: underline;
+}
+
+/* bouton charger plus */
+.btn-plus {
+  padding: 12px 30px;
+  background: transparent;
+  border: 2px solid #e94560;
+  border-radius: 5px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn-plus:hover {
+  background-color: #e94560;
+}

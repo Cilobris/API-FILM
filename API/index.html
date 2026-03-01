@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mon Site de Films</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- barre de navigation -->
+  <div class="navbar">
+    <h1>🎬 Mon Site de Films</h1>
+  </div>
+
+  <!-- boutons de catégorie -->
+  <div class="categories">
+    <button class="btn-cat active" data-category="trending">Tendances</button>
+    <button class="btn-cat" data-category="popular">Populaires</button>
+    <button class="btn-cat" data-category="top_rated">Mieux notés</button>
+    <button class="btn-cat" data-category="upcoming">À venir</button>
+  </div>
+
+  <!-- formulaire de recherche par genre -->
+  <div class="form-genres">
+    <h3>Rechercher par genre</h3>
+    <form id="formGenres">
+      <div class="checkboxes" id="checkboxes">
+        <!-- les genres seront ajoutés par le JS -->
+      </div>
+      <button type="submit" class="btn-recherche">Rechercher</button>
+      <button type="button" id="btnReset" class="btn-reset">Réinitialiser</button>
+    </form>
+  </div>
+
+  <h2 id="sectionTitle" style="text-align:center; margin: 20px 0;">Films tendances</h2>
+
+  <!-- grille de films -->
+  <div id="moviesGrid" class="grid">
+  </div>
+
+  <!-- popup détails -->
+  <div id="modal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <span id="closeModal" class="close-btn">X Fermer</span>
+      <img id="modalPoster" src="" alt="affiche" />
+      <div class="modal-text">
+        <h2 id="modalTitle"></h2>
+        <p id="modalDate"></p>
+        <p id="modalNote"></p>
+        <p id="modalDuree"></p>
+        <p id="modalOverview"></p>
+        <p id="modalGenres"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- bouton charger plus -->
+  <div style="text-align:center; padding: 20px 0 40px 0;">
+    <button id="btnPlusFilms" class="btn-plus" style="display:none;">Charger plus de films ⬇</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
